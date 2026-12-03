@@ -2,66 +2,111 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 
-<head class="cursor-[url(imgs/sym597.cur),_auto] bg-[#FBE9E7] text-[#6B3827] min-h-screen">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title> Contato!</title>
 
-      
-  </head>
-  
-<body class="cursor-[url(imgs/sym597.cur),_auto] bg-[#FBE9E7] text-[#6B3827] min-h-screen">
-  
-   <header>
-     
-     <div class= "banner">
-        <img src="imgs/imbanner.jpg" alt="Banner do site"></div>
-     
-  </header>
-  
-    <nav>
-        <a href="index.html">Página Principal</a>
-        <a href="sobre.html">Sobre Mim</a>
-        <a href="contato.html">Contato</a>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Contato!</title>
+</head>
+
+<body class="cursor-[url(imgs/sym597.cur),_auto] min-h-screen flex flex-col">
+
+    <header class="text-center">
+        <div class="banner w-full overflow-hidden">
+            <img src="imgs/imbanner.jpg"
+                 alt="Banner do site"
+                 class="block w-full max-h-[230px] object-cover">
+        </div>
+    </header>
+
+    <nav class="flex flex-wrap justify-center items-center gap-3 p-3">
+
+        <a href="index.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Página Principal
+        </a>
+
+        <a href="sobre.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Sobre Mim
+        </a>
+
+        <a href="contato.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Contato
+        </a>
+
     </nav>
 
-    <main>
+    <main class="w-[90%] max-w-[900px] mx-auto my-8 p-6 md:p-8 rounded-xl shadow-md">
 
+        <h3 class="text-center text-xl md:text-2xl font-bold mb-5 font-['New_Century_Schoolbook','TeX_Gyre_Schola',serif]">
+            Esses são meus contatos . . .
+        </h3>
 
-<h3 class="text-[#292f25] class="font-['New_Century_Schoolbook','TeX_Gyre_Schola',serif]" class="whitespace-normal">
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤEsses são meus contatos . . . </h3>
+        <p class="text-center mb-6 font-['New_Century_Schoolbook','TeX_Gyre_Schola',serif]">
+            Como formas de me contatar, eu possuo WhatsApp, Instagram e Email.
+        </p>
 
-        <p class="text-[#794B38] font-['New_Century_Schoolbook','TeX_Gyre_Schola',serif]">
-          como formas de me contatar, eu possuo WhatsApp, Instagram e Email
-        <img src="imgs/imcont.png"alt= Imagem com cada uma das formas que você pode me contatar>
-      <nav>
-      <a href= "https://wa.me/qr/JDCE7P4X6FGBD1"> Meu WhatsApp </a>
-      <a href= "https://www.instagram.com/gui__.l?stkn=MWF1OHZ1bHhuZXI2eA==">Meu Instagram</a>
-      <a href= "@guilherme.lima262@aluno.ce.gov.br"> Meu email </a>
-      </nav>
-      
+        <img src="imgs/imcont.png"
+             alt="Imagem com cada uma das formas que você pode me contatar"
+             class="w-full max-w-xl h-auto mx-auto my-6 rounded-xl shadow-md">
+
+        <nav class="flex flex-wrap justify-center items-center gap-4 p-4 rounded-xl">
+
+            <a href="https://wa.me/qr/JDCE7P4X6FGBD1"
+               class="botao">
+                Meu WhatsApp
+            </a>
+
+            <a href="https://www.instagram.com/gui__.l?stkn=MWF1OHZ1bHhuZXI2eA=="
+               class="botao">
+                Meu Instagram
+            </a>
+
+            <a href="mailto:guilherme.lima262@aluno.ce.gov.br"
+               class="botao">
+                Meu Email
+            </a>
+
+        </nav>
+
     </main>
-    
-    <main>
-        <div class="gitios">
-            <a class="botao" href="https://github.com/skyvress">Meu GitHub</a>
+
+    <main class="w-[90%] max-w-[900px] mx-auto mb-8 p-6 md:p-8 rounded-xl shadow-md">
+
+        <div class="flex flex-wrap justify-center gap-4">
+
+            <div class="gitios">
+                <a class="botao" href="https://github.com/skyvress">
+                    Meu GitHub
+                </a>
+            </div>
+
+            <div class="PHP">
+                <a class="botao" href="https://github.com/skyvress/LISTA-PHP-.git">
+                    Atividades PHP
+                </a>
+            </div>
+
+            <div class="TecFerr">
+                <a class="botao" href="TecFerr.html">
+                    Tecnologias e Ferramentas que utilizo
+                </a>
+            </div>
+
         </div>
-              <div class="PHP">
-        <a class="botao" href ="https://github.com/skyvress/LISTA-PHP-.git">Atividades PHP</a>
-      </div>
-      <div class="TecFerr">
-        <a class="botao" href= "TecFerr.html"> Tecnologias e Ferramentas que utilizo</a>
-      </div>
+
     </main>
-    <footer>
-        <p> ꒰ঌ Guilherme Oliveira ! ໒꒱ </p>
+
+    <footer class="mt-auto p-4 text-center text-white">
+        <p>꒰ঌ Guilherme Oliveira ! ໒꒱</p>
     </footer>
 
 </body>
 
 </html>
-
-
-
