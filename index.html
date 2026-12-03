@@ -5,73 +5,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
     <link rel="stylesheet" href="style.css">
 
     <title>Início</title>
 </head>
 
-<body class="cursor-[url(imgs/sym597.cur),_auto] bg-[#FBE9E7] text-[#6B3827] min-h-screen">
+<body class="cursor-[url(imgs/sym597.cur),_auto] min-h-screen flex flex-col">
 
-    <header>
-        <div class="banner">
-            <img src="imgs/imbanner.jpg" alt="Banner do site">
+    <header class="text-center">
+        <div class="banner w-full overflow-hidden">
+            <img src="imgs/imbanner.jpg"
+                 alt="Banner do site"
+                 class="block w-full max-h-[230px] object-cover">
         </div>
     </header>
 
-    <nav class="bg-[#FDC591] text-[#7A351D] border-y border-[#E6A16B]">
-        <a href="index.html" class="hover:text-[#BF360C] transition-colors duration-300">Página Principal</a>
-        <a href="sobre.html" class="hover:text-[#BF360C] transition-colors duration-300">Sobre Mim</a>
-        <a href="contato.html" class="hover:text-[#BF360C] transition-colors duration-300">Contato</a>
+    <nav class="flex flex-wrap justify-center items-center gap-3 p-3">
+
+        <a href="index.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Página Principal
+        </a>
+
+        <a href="sobre.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Sobre Mim
+        </a>
+
+        <a href="contato.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Contato
+        </a>
+
     </nav>
 
-    <main class="bg-[#FFF8F1] text-[#6B3827]">
+    <main class="w-[90%] max-w-[900px] mx-auto my-8 p-6 md:p-8 rounded-xl shadow-md">
 
-        <h3 class="text-[#292f25] class="font-['New_Century_Schoolbook','TeX_Gyre_Schola',serif]" class="whitespace-normal">
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤBem-vindo(a) ao meu incrível e perfeito portfólio
+        <h3 class="text-center text-xl md:text-2xl font-bold font-['New_Century_Schoolbook','TeX_Gyre_Schola',serif] mb-6">
+            Bem-vindo(a) ao meu incrível e perfeito portfólio
         </h3>
 
-        <p class="text-[#794B38] font-['New_Century_Schoolbook','TeX_Gyre_Schola',serif]">
+        <p class="text-justify leading-relaxed font-['New_Century_Schoolbook','TeX_Gyre_Schola',serif]">
             Oi! Eu sou Guilherme Oliveira Lima, eu sou estudante técnico de Informática da EEEP Jeová Costa Lima.
-            <br>
+            <br><br>
+
             Quando pequeno, eu tive muitas casas e me mudava muito, até que me mudei de forma definitiva para um bairro meio distante, mas não mudei de escola e foi na Escola Tia Benilce que conheci meus melhores amigos mesmo que eu não socializasse. Dentre eles principalmente a Malu, a pessoa que fez com que eu tivesse muitos amigos futuramente e que me apresentou várias das coisas que eu atualmente gosto.
+
             <br><br>
+
             E agora, na adolescência, eu fui para a mesma escola que meus amigos e fiz diversas amizades, contatos com a tecnologia e a psicologia. Moro com as pessoas que eu amo, tenho uma vida normal e tento todo dia aprender algo novo, seja sobre programação, eu mesmo ou qualquer coisa que eu pesquise e crie interesse.
+
             <br><br>
-            Esse é meu mundinho da programação, caso você queira saber mais sobre meus trabalhos e meu repertório de códigos, acesse meu git hub ou veja a categoria dos meus Contatos! Caso queira saber mais sobre mim, acesse a categoria Sobre Mim!
-            <br>
+
+            Esse é meu mundinho da programação, caso você queira saber mais sobre meus trabalhos e meu repertório de códigos, acesse meu GitHub ou veja a categoria dos meus Contatos! Caso queira saber mais sobre mim, acesse a categoria Sobre Mim!
         </p>
 
-        <img src="imgs/guilherme.jpg" alt="Guilherme Oliveira" class="border border-[#F57C00] rounded-lg shadow-lg">
+        <img src="imgs/guilherme.jpg"
+             alt="Guilherme Oliveira"
+             class="w-full max-w-md h-auto mx-auto my-6 rounded-xl border border-[#F6A350] shadow-lg">
 
     </main>
 
-    <main class="bg-[#FDC591]">
+    <main class="w-[90%] max-w-[900px] mx-auto mb-8 p-6 md:p-8 rounded-xl shadow-md">
 
-        <div class="gitios">
-            <a class="botao bg-gradient-to-r from-[#FFA951] to-[#FB8C00] hover:from-[#F57C00] hover:to-[#E65100] text-white transition-all duration-300 border border-[#E65100] rounded-lg shadow-md"
-                href="https://github.com/skyvress">
-                Meu GitHub
-            </a>
-        </div>
+        <div class="flex flex-wrap justify-center gap-4">
 
-        <div class="PHP">
-            <a class="botao bg-gradient-to-r from-[#FFA951] to-[#FB8C00] hover:from-[#F57C00] hover:to-[#E65100] text-white transition-all duration-300 border border-[#E65100] rounded-lg shadow-md"
-                href="https://github.com/skyvress/QUEST-ES-DE-PHP-.git">
-                Atividades PHP
-            </a>
-        </div>
+            <div class="gitios">
+                <a class="botao"
+                   href="https://github.com/skyvress">
+                    Meu GitHub
+                </a>
+            </div>
 
-        <div class="TecFerr">
-            <a class="botao bg-gradient-to-r from-[#FFA951] to-[#FB8C00] hover:from-[#F57C00] hover:to-[#E65100] text-white transition-all duration-300 border border-[#E65100] rounded-lg shadow-md"
-                href="TecFerr.html">
-                Tecnologias e Ferramentas que utilizo
-            </a>
+            <div class="PHP">
+                <a class="botao"
+                   href="https://github.com/skyvress/QUEST-ES-DE-PHP-.git">
+                    Atividades PHP
+                </a>
+            </div>
+
+            <div class="TecFerr">
+                <a class="botao"
+                   href="TecFerr.html">
+                    Tecnologias e Ferramentas que utilizo
+                </a>
+            </div>
+
         </div>
 
     </main>
 
-    <footer class="bg-[#BF360C] text-[#FBE9E7] border-t border-[#E65100]">
+    <footer class="mt-auto p-4 text-center text-white">
         <p>꒰ঌ Guilherme Oliveira ! ໒꒱</p>
     </footer>
 
