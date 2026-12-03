@@ -5,55 +5,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
     <link rel="stylesheet" href="style.css">
 
     <title>Ferramentas e Tecnologias!</title>
 </head>
 
-<body class="cursor-[url(imgs/sym597.cur),_auto] bg-[#FBE9E7] text-[#6B3827] min-h-screen">
+<body class="cursor-[url(imgs/sym597.cur),_auto] min-h-screen flex flex-col">
 
-    <header>
-      <div class= "banner">
-        <img src="imgs/imbanner.jpg" alt="Banner do site"></div>
-
-    </header>
-      <nav>
-        <a href="index.html">Página Principal</a>
-        <a href="sobre.html">Sobre Mim</a>
-        <a href="contato.html">Contato</a>
-      </nav>
-
-  <main>
-<img src= "imgs/imtec.png" alt="Título das ferramentas e tecnologias">
-    <nav>
-      <a href= "https://github.com">Git Hub</a>
-<a href= "https://vscode.com">Vs Code</a>
-    </nav>
-      
-    <nav>
-<a href= "https://www.python.org"> Python</a>
-<a href="https://mozilla.org">HTML</a>
-<a href="https://mozilla.org">CSS</a>
-<a href="https://github.io">Portugol Studio</a>
-<a href="https://php.net">PHP</a>
-
-    </nav>
-  </main>
-
-    <main>
-        <div class="gitios">
-            <a class="botao" href="https://github.com/skyvress">Meu GitHub</a>
+    <header class="text-center">
+        <div class="banner w-full overflow-hidden">
+            <img src="imgs/imbanner.jpg"
+                 alt="Banner do site"
+                 class="block w-full max-h-[230px] object-cover">
         </div>
-              <div class="PHP">
-        <a class="botao" href ="https://github.com/skyvress/QUEST-ES-DE-PHP-.git">Atividades PHP</a>
-      </div>
-      <div class="TecFerr">
-        <a class="botao" href= "TecFerr.html"> Tecnologias e Ferramentas que utilizo</a>
-      </div>
+    </header>
+
+    <nav class="flex flex-wrap justify-center items-center gap-3 p-3">
+
+        <a href="index.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Página Principal
+        </a>
+
+        <a href="sobre.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Sobre Mim
+        </a>
+
+        <a href="contato.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Contato
+        </a>
+
+    </nav>
+
+    <main class="w-[90%] max-w-[900px] mx-auto my-8 p-6 md:p-8 rounded-xl shadow-md">
+
+        <img src="imgs/imtec.png"
+             alt="Título das ferramentas e tecnologias"
+             class="w-full max-w-xl h-auto mx-auto my-6 rounded-lg">
+
+        <section class="my-6 p-5 rounded-xl">
+
+            <h3 class="text-xl font-bold text-center mb-5">
+                Ferramentas
+            </h3>
+
+            <div class="flex flex-wrap justify-center gap-4">
+
+                <a href="https://github.com"
+                   class="botao">
+                    GitHub
+                </a>
+
+                <a href="https://code.visualstudio.com"
+                   class="botao">
+                    VS Code
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="my-6 p-5 rounded-xl">
+
+            <h3 class="text-xl font-bold text-center mb-5">
+                Linguagens e Tecnologias
+            </h3>
+
+            <div class="flex flex-wrap justify-center gap-4">
+
+                <a href="https://www.python.org"
+                   class="botao">
+                    Python
+                </a>
+
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"
+                   class="botao">
+                    HTML
+                </a>
+
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"
+                   class="botao">
+                    CSS
+                </a>
+
+                <a href="https://portugol.dev"
+                   class="botao">
+                    Portugol Studio
+                </a>
+
+                <a href="https://www.php.net"
+                   class="botao">
+                    PHP
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
-    <footer>
-        <p> ꒰ঌ Guilherme Oliveira ! ໒꒱ </p>
+
+    <main class="w-[90%] max-w-[900px] mx-auto mb-8 p-6 md:p-8 rounded-xl shadow-md">
+
+        <div class="flex flex-wrap justify-center gap-4">
+
+            <div class="gitios">
+                <a class="botao" href="https://github.com/skyvress">
+                    Meu GitHub
+                </a>
+            </div>
+
+            <div class="PHP">
+                <a class="botao" href="https://github.com/skyvress/QUEST-ES-DE-PHP-.git">
+                    Atividades PHP
+                </a>
+            </div>
+
+            <div class="TecFerr">
+                <a class="botao" href="TecFerr.html">
+                    Tecnologias e Ferramentas que utilizo
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="mt-auto p-4 text-center text-white">
+        <p>꒰ঌ Guilherme Oliveira ! ໒꒱</p>
     </footer>
 
 </body>
