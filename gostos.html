@@ -1,62 +1,139 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
     <link rel="stylesheet" href="style.css">
 
     <title>Página bônus?!?!</title>
 </head>
 
-<body class="cursor-[url(imgs/sym597.cur),_auto] bg-[#FBE9E7] text-[#6B3827] min-h-screen" >
-    
-    <header>
-  <div class= "banner">
-  <img src="imgs/imbanner.jpg" alt="Banner do site"></div>
+<body class="cursor-[url(imgs/sym597.cur),_auto] min-h-screen flex flex-col">
 
-    </header> 
-    <nav>
-        <a href="index.html">Página Principal</a>
-        <a href="sobre.html">Sobre Mim</a>
-        <a href="contato.html">Contato</a>
-    </nav>
-<main>
-<h3 class="text-[#292f25]"> Como assim você achou a página bônus?!?!</h3>
-    <p class="text-[#612942]"> Tudo bem, ja que você achou aqui mesmo, vou te contar mais dos meus gostos e amigos </p>
-  <p class="text-[#612942]">
-Esse aqui sou eu, eu tenho vários amigos e pessoas importantes pra mim, eu amo todas elas como se fossem parte da minha família, na verdade ate mais que isso. 
-<img src="imgs/oi23.jpg" alt="Guilherme, criador do site, em uma foto tirada às exatas 3:33 da madrugada ">
-    
-Mas eu acho que não sou tãaaaaao sozinho assim, na verdade eu tenho muitas pessoas especiais do meu lado, que pretendo levar pra minha vida. Esses aqui são Mirela, Alice, Juan, Leoany, Kauê e Vitor Lucas (e eu clarinho)
-<img src="imgs/miglos.png" alt="Foto com meus amigos tirada pelo meu tablet em algumas aulas vagas ( que pudemos tirar fotos ) e em uma pizzaria com a Mirela ">
-
-    
-Eu tenho vários hobbies, como por exemplo jogar, desenhar e tocar violão ( futuramente pretendo tocar bateria ou baixo ). Mas, como um bom taurino, eu também amo comer e viajar
-<img src="imgs/refri.jpeg" alt="Eu viajando de carro e comendo mc Donald's pela primeira vez!">
-      
-e por fim, eu tenho como companhia indireta os meus artistas favoritos!
-<img src="imgs/bbs.jpg" alt= "Colagem com Sabrina Carpenter, Lana del Rey, Nanda Tsunami, Jão, Chase Atlantic e Marina Sena">
-    
-menção honrosa as pessoas da minha família, Malu, Duda, Jhulia e Vitor Lucas 🍀
-</main>
-  
-  </body>
-
-    <main>
-        <div class="gitios">
-            <a class="botao" href="https://github.com/skyvress">Meu GitHub</a>
+    <header class="text-center">
+        <div class="banner w-full overflow-hidden">
+            <img src="imgs/imbanner.jpg"
+                 alt="Banner do site"
+                 class="block w-full max-h-[230px] object-cover">
         </div>
-              <div class="PHP">
-        <a class="botao" href ="https://github.com/skyvress/QUEST-ES-DE-PHP-.git">Atividades PHP</a>
-      </div>
-      <div class="TecFerr">
-        <a class="botao" href= "TecFerr.html"> Tecnologias e Ferramentas que utilizo</a>
-      </div>
+    </header>
+
+    <nav class="flex flex-wrap justify-center items-center gap-3 p-3">
+
+        <a href="index.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Página Principal
+        </a>
+
+        <a href="sobre.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Sobre Mim
+        </a>
+
+        <a href="contato.html"
+           class="px-5 py-2 rounded-lg bg-gradient-to-r from-[#F65A1E] to-[#E5231F] text-white font-bold shadow-md transition-all duration-300 hover:from-[#F9772D] hover:to-[#F6A350] hover:-translate-y-1">
+            Contato
+        </a>
+
+    </nav>
+
+    <main class="w-[90%] max-w-[900px] mx-auto my-8 p-6 md:p-8 rounded-xl shadow-md">
+
+        <h3 class="text-center text-xl md:text-2xl font-bold mb-5">
+            Como assim você achou a página bônus?!?!
+        </h3>
+
+        <p class="text-center mb-6">
+            Tudo bem, já que você achou aqui mesmo, vou te contar mais dos meus gostos e amigos.
+        </p>
+
+        <section class="my-6 p-5 rounded-xl">
+
+            <p class="text-justify mb-4">
+                Esse aqui sou eu, eu tenho vários amigos e pessoas importantes pra mim, eu amo todas elas como se fossem parte da minha família, na verdade até mais que isso.
+            </p>
+
+            <img src="imgs/oi23.jpg"
+                 alt="Guilherme, criador do site, em uma foto tirada às exatas 3:33 da madrugada"
+                 class="w-full max-w-md h-auto mx-auto my-6 rounded-xl shadow-lg border border-[#F6A350]">
+
+        </section>
+
+        <section class="my-6 p-5 rounded-xl">
+
+            <p class="text-justify mb-4">
+                Mas eu acho que não sou tãaaaaao sozinho assim, na verdade eu tenho muitas pessoas especiais do meu lado, que pretendo levar pra minha vida. Esses aqui são Mirela, Alice, Juan, Leoany, Kauê e Vitor Lucas (e eu clarinho).
+            </p>
+
+            <img src="imgs/miglos.png"
+                 alt="Foto com meus amigos tirada pelo meu tablet em algumas aulas vagas e em uma pizzaria com a Mirela"
+                 class="w-full max-w-2xl h-auto mx-auto my-6 rounded-xl shadow-lg border border-[#F6A350]">
+
+        </section>
+
+        <section class="my-6 p-5 rounded-xl">
+
+            <p class="text-justify mb-4">
+                Eu tenho vários hobbies, como por exemplo jogar, desenhar e tocar violão (futuramente pretendo tocar bateria ou baixo). Mas, como um bom taurino, eu também amo comer e viajar.
+            </p>
+
+            <img src="imgs/refri.jpeg"
+                 alt="Eu viajando de carro e comendo McDonald's pela primeira vez!"
+                 class="w-full max-w-md h-auto mx-auto my-6 rounded-xl shadow-lg border border-[#F6A350]">
+
+        </section>
+
+        <section class="my-6 p-5 rounded-xl">
+
+            <p class="text-justify mb-4">
+                E por fim, eu tenho como companhia indireta os meus artistas favoritos!
+            </p>
+
+            <img src="imgs/bbs.jpg"
+                 alt="Colagem com Sabrina Carpenter, Lana Del Rey, Nanda Tsunami, Jão, Chase Atlantic e Marina Sena"
+                 class="w-full max-w-2xl h-auto mx-auto my-6 rounded-xl shadow-lg border border-[#F6A350]">
+
+        </section>
+
+        <p class="text-center font-bold text-[#E05224] mt-8">
+            Menção honrosa às pessoas da minha família: Malu, Duda, Jhulia e Vitor Lucas 🍀
+        </p>
+
     </main>
-    <footer>
-        <p>Guilherme Oliveira!</p>
+
+    <main class="w-[90%] max-w-[900px] mx-auto mb-8 p-6 md:p-8 rounded-xl shadow-md">
+
+        <div class="flex flex-wrap justify-center gap-4">
+
+            <div class="gitios">
+                <a class="botao" href="https://github.com/skyvress">
+                    Meu GitHub
+                </a>
+            </div>
+
+            <div class="PHP">
+                <a class="botao" href="https://github.com/skyvress/QUEST-ES-DE-PHP-.git">
+                    Atividades PHP
+                </a>
+            </div>
+
+            <div class="TecFerr">
+                <a class="botao" href="TecFerr.html">
+                    Tecnologias e Ferramentas que utilizo
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="mt-auto p-4 text-center text-white">
+        <p>꒰ঌ Guilherme Oliveira ! ໒꒱</p>
     </footer>
 
 </body>
